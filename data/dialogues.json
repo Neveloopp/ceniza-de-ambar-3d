@@ -1,0 +1,73 @@
+{
+  "maren_intro": {
+    "speaker": "Maren",
+    "portrait": "maren",
+    "lines": [
+      "Llegas tarde, Iria. El festival ya encendió sus velas y tú sigues oliendo a bosque.",
+      "Esta noche el faro volvió a llamar. Y no llamó con la voz de tu abuela: llamó con la de tu madre.",
+      "Liria entregó su voz para que el valle tuviera color. Ahora su eco está atrapado en la torre, y Robledal empieza a olvidar los nombres.",
+      "La ceniza devora lo que toca. Primero los nombres; después, los recuerdos. Tú puedes escucharla. Eso te hace distinta.",
+      "Ve al santuario, al oeste del bosque, y despierta la brasa. Si el Coro te responde, sabremos que aún hay tiempo."
+    ],
+    "choices": [
+      {
+        "text": "He venido a escuchar",
+        "action": "accept"
+      },
+      {
+        "text": "Necesito prepararme",
+        "action": "close"
+      }
+    ]
+  },
+  "maren_hint": {
+    "speaker": "Maren",
+    "portrait": "maren",
+    "lines": [
+      "El santuario sigue esperando bajo los árboles viejos, al oeste.",
+      "Cuando la brasa despierte, la puerta de la Cripta reconocerá tu pulso. Hasta entonces, no fuerces la entrada.",
+      "Y escucha antes de golpear. La Raíz no odia la luz: la recuerda."
+    ],
+    "choices": []
+  },
+  "maren_gate": {
+    "speaker": "Maren",
+    "portrait": "maren",
+    "lines": [
+      "La Cripta está al norte, más allá del robledal. La puerta ya debería reconocerte.",
+      "Dentro, la Raíz sueña con hambre. No es una bestia: es una memoria que se negó a soltar.",
+      "Cuando la enfrentes, recuerda que tu pulso también es una voz."
+    ],
+    "choices": []
+  },
+  "maren_victory": {
+    "speaker": "Maren",
+    "portrait": "maren",
+    "lines": [
+      "Has vuelto. Y el valle sigue sabiendo tu nombre.",
+      "No has arrancado la Raíz. Has escuchado lo que soñaba. Eso es más raro, y más difícil.",
+      "Descansa, Iria. El Coro tendrá otros nombres que devolver, pero hoy Robledal puede dormir."
+    ],
+    "choices": []
+  },
+  "tilo": {
+    "speaker": "Tilo",
+    "portrait": "tilo",
+    "lines": [
+      "¡Iria! ¿Has visto a mi padre? Ren dibujaba mapas. Decía que un mapa era una promesa con bordes.",
+      "Encontré tres páginas rotas bajo la casa. Están marcadas con los refugios del valle.",
+      "Si vas al santuario, mira entre las piedras. A veces mi padre dejaba marcas donde nadie más miraba."
+    ],
+    "choices": []
+  },
+  "eco_liria": {
+    "speaker": "Eco de Liria",
+    "portrait": "liria",
+    "lines": [
+      "«Iria. Si oyes esto, estás más cerca de lo que yo estuve nunca.»",
+      "«La brasa no te dará poder. Te dará una forma de escuchar sin perderte.»",
+      "«Cuando llegues a la Cripta, no me busques a mí. Búscate a ti. Y no entregues tu voz.»"
+    ],
+    "choices": []
+  }
+}

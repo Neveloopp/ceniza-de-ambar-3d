@@ -1,0 +1,99 @@
+{
+  "prologue": {
+    "title": "Prólogo",
+    "subtitle": "El último faro de Robledal",
+    "image": "res://assets/illustrations/prologue.png",
+    "tint": [
+      1.0,
+      0.7,
+      0.34
+    ],
+    "pages": [
+      {
+        "text": "Vael tuvo color mientras el Coro de Cristal pudo cantar. Cada faro ardía con una voz prestada, y nadie preguntaba de quién.",
+        "portrait": "iria",
+        "voice": "res://assets/audio/voice/prologue_01.mp3",
+        "duration": 9.1
+      },
+      {
+        "text": "Para sostener la Canción, cada faro exigía una Voz: alguien que entregara sus recuerdos para que los demás conservaran los suyos.",
+        "portrait": "liria",
+        "voice": "res://assets/audio/voice/prologue_02.mp3",
+        "duration": 8.52
+      },
+      {
+        "text": "Nadie explicó el precio hasta que las calles empezaron a olvidar sus nombres. Primero se borraron los rostros. Después, las razones.",
+        "portrait": "maren",
+        "voice": "res://assets/audio/voice/prologue_03.mp3",
+        "duration": 10.94
+      },
+      {
+        "text": "Iria aprendió a escuchar ecos. Y una noche, el eco de su madre la llamó desde el faro de Robledal.",
+        "portrait": "liria",
+        "voice": "res://assets/audio/voice/prologue_04.mp3",
+        "duration": 7.63
+      }
+    ],
+    "music": "title"
+  },
+  "boss_raiz": {
+    "title": "La Raíz que Sueña",
+    "subtitle": "Cripta de las Raíces",
+    "image": "res://assets/maps/cripta.png",
+    "tint": [
+      1.0,
+      0.62,
+      0.34
+    ],
+    "pages": [
+      {
+        "text": "Algo antiguo sueña bajo el valle. Y sueña con hambre.",
+        "voice": "res://assets/audio/voice/boss_raiz_01.mp3",
+        "duration": 5.23
+      },
+      {
+        "text": "La Raíz no odia la luz. La recuerda, y por eso quiere devorarla antes de que vuelva a dolerle.",
+        "voice": "res://assets/audio/voice/boss_raiz_02.mp3",
+        "duration": 7.66
+      }
+    ],
+    "music": "boss"
+  },
+  "ending_canto": {
+    "title": "Un Canto Nuevo",
+    "subtitle": "Nadie más será una voz prestada.",
+    "image": "res://assets/illustrations/ending_canto.png",
+    "music": "ending",
+    "tint": [
+      0.92,
+      0.78,
+      1.0
+    ],
+    "pages": [
+      {
+        "text": "Iria reunió los dieciocho ecos y las seis promesas. No los ofreció al Coro: los puso entre todos.",
+        "portrait": "iria",
+        "voice": "res://assets/audio/voice/ending_canto_01.mp3",
+        "duration": 8.38
+      },
+      {
+        "text": "El Coro aprendió a escuchar. Los faros dejaron de ser bocas y se volvieron ventanas.",
+        "portrait": "coro",
+        "voice": "res://assets/audio/voice/ending_canto_02.mp3",
+        "duration": 6.98
+      },
+      {
+        "text": "Varo bajó de su trono sin corona. Maren le dio la carta. Liria cantó desde el ámbar, una última vez, sin gastarse.",
+        "portrait": "maren",
+        "voice": "res://assets/audio/voice/ending_canto_03.mp3",
+        "duration": 9.96
+      },
+      {
+        "text": "Y Vael tuvo un canto nuevo, hecho de voces que se sabían incompletas y aun así cantaban.",
+        "portrait": "liria",
+        "voice": "res://assets/audio/voice/ending_canto_04.mp3",
+        "duration": 5.88
+      }
+    ]
+  }
+}

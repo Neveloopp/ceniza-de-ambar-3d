@@ -1,0 +1,16 @@
+# Godot generated data
+.godot/
+
+# Build outputs (APKs, signatures, keystores)
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS metadata
+.DS_Store
